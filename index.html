@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gerador de Senhas</title>
+    <link rel="shortcut icon" href="./media/cadeado.png" type="image/x-icon" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="./javascript/script.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Gerador de Senhas</h1>
+
+      <div class="form-group">
+        <label>Tamanho da senha: </label>
+        <input type="range" id="tamanho" min="6" max="30" value="12" />
+        <span id="tamanho-valor">12</span>Caracteres
+      </div>
+
+      <div class="checkbox-group">
+        <label class="checkbox-item">
+          <input
+            type="checkbox"
+            id="maiusculas"
+            class="checkbox-item"
+            checked
+          />
+          <span class="checkmark"></span>
+          Letras Maiúsculas (A-Z)
+        </label>
+
+        <label class="checkbox-item">
+          <input
+            type="checkbox"
+            id="minusculas"
+            class="checkbox-item"
+            checked
+          />
+          <span class="checkmark"></span>
+          Letras Minúsculas (a-z)
+        </label>
+
+        <label class="checkbox-item">
+          <input type="checkbox" id="numeros" class="checkbox-item" checked />
+          <span class="checkmark"></span>
+          Números (0-9)
+        </label>
+
+        <label class="checkbox-item">
+          <input type="checkbox" id="simbolos" class="checkbox-item" checked />
+          <span class="checkmark"></span>
+          Símbolos (!@#$%)
+        </label>
+      </div>
+
+      <div class="senha-box">
+        <button id="gerar">Gerar Senha</button>
+
+        <div id="senha-gerada">
+          <input type="text" id="senha-input" readonly />
+          <button id="copiar">📋 Copiar</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
